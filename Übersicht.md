@@ -15,7 +15,7 @@ Wie können regressionsbasierte Machine Learning Modelle zur retrospektiven Vorh
 ***
 ## Projekt Workflow:
 
-[Workflow Board] (https://miro.com/app/board/uXjVJyJRsyM=/?share_link_id=203735676385)
+[Workflow Board](https://miro.com/app/board/uXjVJyJRsyM=/?share_link_id=203735676385)
 
 ***
 
