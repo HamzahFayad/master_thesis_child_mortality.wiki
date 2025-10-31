@@ -1,0 +1,19 @@
+# Datensätze
+Verwendete Datensätze stammen aus [Our World in Data](https://ourworldindata.org/).
+
+Our World in Data sammelt, vereinheitlicht und visualisiert Daten zu diversen Themen (Health, Education, Environment, Demography, Economy ...).
+
+Daten stammen primär aus Organisationen wie WHO, World Bank und den Vereinten Nationen.
+
+Dieses Projekt nutzt 10 Datensätze aus Our World in Data:
+
+- [Child mortality rate (U5MR, per 100 live births)](https://ourworldindata.org/grapher/child-mortality-igme)
+- [GDP per capita (international $, PPP)](https://ourworldindata.org/grapher/gdp-per-capita-worldbank)
+- [Total health spending per person (international $)](https://ourworldindata.org/grapher/annual-healthcare-expenditure-per-capita)
+- [Medical doctors (per 1,000 people)](https://ourworldindata.org/grapher/physicians-per-1000-people)
+- [Nurses and midwives (per 1,000 people)](https://ourworldindata.org/grapher/nurses-and-midwives-per-1000-people)
+- [Share of the population not using an improved water source (%)](https://ourworldindata.org/grapher/share-without-improved-water)
+- [Share of people who are undernourished (%)](https://ourworldindata.org/grapher/prevalence-of-undernourishment)
+- [Childhood vaccination coverage (%)](https://ourworldindata.org/grapher/vaccination-coverage-who-unicef?tab=map&metric=coverage&antigen=dtpcv3)
+- [Share of the population living in urban areas (%)](https://ourworldindata.org/grapher/share-of-population-urban)
+- [Years of schooling (Average years among women)](https://ourworldindata.org/grapher/years-of-schooling?metric_type=average_years_schooling&level=all&sex=girls)
