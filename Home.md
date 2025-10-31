@@ -22,4 +22,6 @@ Eine Simulation in Form einer webbasierten Demo ergänzt die Arbeit damit, wie s
 
 ## Aktueller Status:
 
-- Explorative Datenanalyse und erste Versuche für Imputationen (Data Preprocessing)
+- raw merged Datensatz ist bereit (193 countries, 1158 rows)
+- Train-Test-Split mit GroupShuffleSplit (Versuch 1 mit n_splits=1)
+- weitere Explorative Datenanalyse und erste Versuche für Imputationen (Data Preprocessing)
