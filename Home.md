@@ -16,6 +16,8 @@ Eine Simulation in Form einer webbasierten Demo ergänzt die Arbeit damit, wie s
 
 ([Übersicht](https://github.com/HamzahFayad/master_thesis_child_mortality/wiki/%C3%9Cbersicht))
 
+([Daten](https://github.com/HamzahFayad/master_thesis_child_mortality/wiki/Daten))
+
 ***
 
 ## Aktueller Status:
