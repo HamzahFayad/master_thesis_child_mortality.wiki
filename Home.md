@@ -12,6 +12,9 @@ Eine Simulation in Form einer webbasierten Demo ergänzt die Arbeit damit, wie s
 
 ***
 
+Inhalt:
+[Übersicht] (Übersicht)
+
 ## Aktueller Status:
 
 - Explorative Datenanalyse und erste Versuche für Imputationen (Data Preprocessing)
