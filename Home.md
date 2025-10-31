@@ -20,7 +20,7 @@ Eine Simulation in Form einer webbasierten Demo ergänzt die Arbeit damit, wie s
 
 ***
 
-## Aktueller Status:
+## Aktueller Status und nächste Schritte:
 
 - raw merged Datensatz ist bereit (193 countries, 1158 rows)
 - Train-Test-Split mit GroupShuffleSplit (Versuch 1 mit n_splits=1)
