@@ -17,3 +17,6 @@ Dieses Projekt nutzt 10 Datensätze aus Our World in Data:
 - [Childhood vaccination coverage (%)](https://ourworldindata.org/grapher/vaccination-coverage-who-unicef?tab=map&metric=coverage&antigen=dtpcv3)
 - [Share of the population living in urban areas (%)](https://ourworldindata.org/grapher/share-of-population-urban)
 - [Years of schooling (Average years among women)](https://ourworldindata.org/grapher/years-of-schooling?metric_type=average_years_schooling&level=all&sex=girls)
+
+
+Die Roh-Datensätze sind als csv Dateien im Ordner [00_data/](https://github.com/HamzahFayad/master_thesis_child_mortality/tree/main/00_data) zu finden.
