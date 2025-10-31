@@ -13,6 +13,11 @@ Wie können regressionsbasierte Machine Learning Modelle zur retrospektiven Vorh
 - Wie wirksam kann ein hypothetisches Simulationstool sein und welche möglichen Erkenntnisse liefert es für Fachnutzer und Entscheidungsträger?
 
 ***
+## Technologie und Werkzeuge:
+Python, Pandas, Jupyter Notebooks, Matplotlib & Seaborn, Scikit-Learn, Streamlit und SHAP
+
+
+***
 ## Projekt Workflow:
 
 [Workflow Board](https://miro.com/app/board/uXjVJyJRsyM=/?share_link_id=203735676385)
