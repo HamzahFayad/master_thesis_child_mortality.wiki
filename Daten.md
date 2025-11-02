@@ -1,7 +1,7 @@
 # Datensätze
 Verwendete Datensätze stammen aus [Our World in Data](https://ourworldindata.org/).
 
-Anhand des Domänenwissens zur Kindersterblichkeit (aktueller Bericht 2024 von UN IGME, diverse Studien, Mosley-Chen theoretisches Modell) wurden sinnvolle, potenziell aussagekräftige Faktoren ausgewählt, die als Features zur Prädiktion der Zielvariable dienen. Da Our World in Data eine große Anzahl an Datensätzen verwaltet, wurden systematisch nach geeigneten Datensätzen in 6 Themenbereichen von OWID gesucht, zu Beginn wurden dabei 18 in Betracht gezogen. 
+Anhand des Domänenwissens zur Kindersterblichkeit (aktueller Bericht 2024 von UN IGME [1], weitere Studien (siehe Kapitel 2), Mosley-Chen theoretisches Modell [2]) wurden sinnvolle, potenziell aussagekräftige Faktoren ausgewählt, die als Features zur Prädiktion der Zielvariable dienen. Da Our World in Data eine große Anzahl an Datensätzen verwaltet, wurden systematisch nach geeigneten Datensätzen in 6 Themenbereichen von OWID gesucht, zu Beginn wurden dabei 18 in Betracht gezogen. 
 
 Nach genauerer Untersuchung der Datensätze (stichprobenartig über die Weltkartenvisualisierungen von Our World in Data) wurden schließlich 9 Datensätze (10 mit Datensatz "Kindersterblichkeitsrate") ausgewählt. Die Auswahl beschrönkte sich auf sozioökonomische, gesundheits- und bildungsbezogene Daten ('Makro' und 'Meso' Faktoren). 
 
@@ -28,3 +28,6 @@ Dieses Projekt nutzt 10 Datensätze aus Our World in Data:
 
 
 Die Roh-Datensätze sind als csv Dateien im Ordner [00_data/](https://github.com/HamzahFayad/master_thesis_child_mortality/tree/main/00_data) zu finden.
+
+_[1] UN IGME, Levels & Trends in Child Mortality, Report 2024, Estimates developed by the United Nations Inter-agency Group for Child Mortality Estimation, 2024._ 
+_[2] Mosley W., Chen L., An Analytical Framework for the Study of Child Survival in Developing Countries,  https://pmc.ncbi.nlm.nih.gov/articles/PMC2572391/pdf/12756980.pdf._
