@@ -29,5 +29,6 @@ Dieses Projekt nutzt 10 Datensätze aus Our World in Data:
 
 Die Roh-Datensätze sind als csv Dateien im Ordner [00_data/](https://github.com/HamzahFayad/master_thesis_child_mortality/tree/main/00_data) zu finden.
 
-_[1] UN IGME, Levels & Trends in Child Mortality, Report 2024, Estimates developed by the United Nations Inter-agency Group for Child Mortality Estimation, 2024._ 
+_[1] UN IGME, Levels & Trends in Child Mortality, Report 2024, Estimates developed by the United Nations Inter-agency Group for Child Mortality Estimation, 2024._
+
 _[2] Mosley W., Chen L., An Analytical Framework for the Study of Child Survival in Developing Countries,  https://pmc.ncbi.nlm.nih.gov/articles/PMC2572391/pdf/12756980.pdf._
