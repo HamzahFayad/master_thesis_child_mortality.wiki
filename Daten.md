@@ -1,13 +1,21 @@
 # Datensätze
 Verwendete Datensätze stammen aus [Our World in Data](https://ourworldindata.org/).
 
+Anhand des Domänenwissens zur Kindersterblichkeit (aktueller Bericht 2024 von UN IGME, diverse Studien, Mosley-Chen theoretisches Modell) wurden sinnvolle, potenziell aussagekräftige Faktoren ausgewählt, die als Features zur Prädiktion der Zielvariable dienen. Da Our World in Data eine große Anzahl an Datensätzen verwaltet, wurden systematisch nach geeigneten Datensätzen in 6 Themenbereichen von OWID gesucht, zu Beginn wurden dabei 18 in Betracht gezogen. 
+
+Nach genauerer Untersuchung der Datensätze (stichprobenartig über die Weltkartenvisualisierungen von Our World in Data) wurden schließlich 9 Datensätze (10 mit Datensatz "Kindersterblichkeitsrate") ausgewählt. Die Auswahl beschrönkte sich auf sozioökonomische, gesundheits- und bildungsbezogene Daten ('Makro' und 'Meso' Faktoren). 
+
+Die restlichen Datensätze haben u.a. geringe Datenverfügbarkeit ("No Data" für viele Länder, zB. Armutsrate, Alphabetisierungrate), und/oder aber sie enthalten mehrere Informationen in einem, was auch ein Ausschlusskrierium war (zB Human Development Index).
+
+***
+
 Our World in Data sammelt, vereinheitlicht und visualisiert Daten zu diversen Themen (Health, Education, Environment, Demography, Economy ...).
 
 Daten stammen primär aus Organisationen wie WHO, World Bank und den Vereinten Nationen.
 
 Dieses Projekt nutzt 10 Datensätze aus Our World in Data:
 
-- [Child mortality rate (U5MR, per 100 live births)](https://ourworldindata.org/grapher/child-mortality-igme)
+- Zielvariable: [Child mortality rate (U5MR, per 100 live births)](https://ourworldindata.org/grapher/child-mortality-igme)
 - [GDP per capita (international $, PPP)](https://ourworldindata.org/grapher/gdp-per-capita-worldbank)
 - [Total health spending per person (international $)](https://ourworldindata.org/grapher/annual-healthcare-expenditure-per-capita)
 - [Medical doctors (per 1,000 people)](https://ourworldindata.org/grapher/physicians-per-1000-people)
