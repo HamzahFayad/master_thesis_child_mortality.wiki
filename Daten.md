@@ -11,7 +11,7 @@ Die restlichen Datensätze haben u.a. geringe Datenverfügbarkeit ("No Data" fü
 
 Our World in Data sammelt, vereinheitlicht und visualisiert Daten zu diversen Themen (Health, Education, Environment, Demography, Economy ...).
 
-Daten stammen primär aus Organisationen wie WHO, World Bank und den Vereinten Nationen.
+Die Daten entnehmen sie primär aus Organisationen wie WHO, World Bank und den Vereinten Nationen.
 
 Dieses Projekt nutzt 10 Datensätze aus Our World in Data:
 
