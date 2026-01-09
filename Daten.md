@@ -1,7 +1,7 @@
 # Datensätze
 Verwendete Datensätze stammen aus [Our World in Data](https://ourworldindata.org/).
 
-Anhand des Domänenwissens zur Kindersterblichkeit (aktueller Bericht 2024 von UN IGME [1], weitere Studien (siehe Kapitel 2), Mosley-Chen theoretisches Modell [2]) wurden sinnvolle, potenziell aussagekräftige Faktoren ausgewählt, die als Features zur Prädiktion der Zielvariable dienen. Da Our World in Data eine große Anzahl an Datensätzen verwaltet, wurden systematisch nach geeigneten Datensätzen in 6 Themenbereichen von OWID gesucht, zu Beginn wurden dabei 18 in Betracht gezogen. 
+Anhand des Domänenwissens zur Kindersterblichkeit (aktueller Bericht 2024 von UN IGME [1], weitere Studien (siehe Kapitel 2), Mosley-Chen theoretisches Modell [2]) wurden sinnvolle, potenziell aussagekräftige Faktoren ausgewählt, die als Features zur Prädiktion der Zielvariable dienen. Da Our World in Data eine große Anzahl an Datensätzen verwaltet, wurden systematisch nach geeigneten Datensätzen in 6 Themenbereichen von OWID gesucht, zu Beginn wurden dabei 16 in Betracht gezogen. 
 
 Nach genauerer Untersuchung der Datensätze (stichprobenartig über die Weltkartenvisualisierungen von Our World in Data) wurden schließlich 9 Datensätze (10 mit Datensatz "Kindersterblichkeitsrate") ausgewählt. Die Auswahl beschrönkte sich auf sozioökonomische, gesundheits- und bildungsbezogene Daten ('Makro' und 'Meso' Faktoren). 
 
