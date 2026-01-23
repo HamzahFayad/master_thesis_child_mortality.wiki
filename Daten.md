@@ -13,7 +13,7 @@ Our World in Data sammelt, vereinheitlicht und visualisiert Daten zu diversen Th
 
 Die Daten entnehmen sie primär aus Organisationen wie WHO, World Bank und den Vereinten Nationen.
 
-Dieses Projekt nutzt 10 Datensätze aus Our World in Data:
+Dieses Projekt nutzt folgende Datensätze aus Our World in Data:
 
 - Zielvariable: [Child mortality rate (U5MR, per 100 live births)](https://ourworldindata.org/grapher/child-mortality-igme)
 - [GDP per capita (international $, PPP)](https://ourworldindata.org/grapher/gdp-per-capita-worldbank)
@@ -25,6 +25,8 @@ Dieses Projekt nutzt 10 Datensätze aus Our World in Data:
 - [Childhood vaccination coverage (%)](https://ourworldindata.org/grapher/vaccination-coverage-who-unicef?tab=map&metric=coverage&antigen=dtpcv3)
 - [Share of the population living in urban areas (%)](https://ourworldindata.org/grapher/share-of-population-urban)
 - [Years of schooling (Average years among women)](https://ourworldindata.org/grapher/years-of-schooling?metric_type=average_years_schooling&level=all&sex=girls)
+- [World Regions](https://ourworldindata.org/grapher/world-regions-according-to-the-world-bank)
+-[World Income Groups](https://ourworldindata.org/grapher/world-bank-income-groups)
 
 
 Die Roh-Datensätze sind als csv Dateien im Ordner [00_data/](https://github.com/HamzahFayad/master_thesis_child_mortality/tree/main/00_data) zu finden.
